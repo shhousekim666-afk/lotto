@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-07T14:34:21.379Z",
+    "generatedAt": "2026-11-14T14:04:16.352Z",
     "weekRange": [
-      1240,
-      1249
+      1241,
+      1250
     ],
     "weeksTracked": 10,
     "monteSims": 100000,
@@ -11,60 +11,6 @@
     "elapsedSec": 3.92
   },
   "weeks": [
-    {
-      "round": 1240,
-      "date": "2026-09-05",
-      "predictions": {
-        "freq": [
-          14,
-          18,
-          27,
-          33,
-          34,
-          45
-        ],
-        "cooccur": [
-          1,
-          3,
-          8,
-          17,
-          27,
-          35
-        ],
-        "monte": [
-          1,
-          3,
-          12,
-          13,
-          20,
-          24
-        ],
-        "delta": [
-          1,
-          7,
-          14,
-          20,
-          27,
-          34
-        ],
-        "genetic": [
-          8,
-          13,
-          18,
-          27,
-          33,
-          34
-        ],
-        "hotcold": [
-          13,
-          15,
-          20,
-          27,
-          28,
-          31
-        ]
-      }
-    },
     {
       "round": 1241,
       "date": "2026-09-12",
@@ -550,6 +496,60 @@
           31
         ]
       }
+    },
+    {
+      "round": 1250,
+      "date": "2026-11-14",
+      "predictions": {
+        "freq": [
+          12,
+          14,
+          16,
+          33,
+          34,
+          38
+        ],
+        "cooccur": [
+          1,
+          12,
+          19,
+          21,
+          34,
+          45
+        ],
+        "monte": [
+          18,
+          30,
+          31,
+          34,
+          38,
+          45
+        ],
+        "delta": [
+          1,
+          7,
+          14,
+          20,
+          27,
+          34
+        ],
+        "genetic": [
+          12,
+          18,
+          27,
+          33,
+          34,
+          45
+        ],
+        "hotcold": [
+          15,
+          18,
+          22,
+          24,
+          28,
+          38
+        ]
+      }
     }
   ],
   "stats": {
@@ -557,21 +557,21 @@
       "name": "빈도 분석",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 3.11,
+      "avgChangePerWeek": 3.22,
       "maxChange": 5,
       "changedWeeks": 9,
-      "avgJaccard": 0.329,
-      "firstVsLastOverlap": 3,
-      "firstVsLastJaccard": 0.333
+      "avgJaccard": 0.314,
+      "firstVsLastOverlap": 2,
+      "firstVsLastJaccard": 0.2
     },
     "cooccur": {
       "name": "공출현 행렬",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 4.78,
+      "avgChangePerWeek": 4.89,
       "maxChange": 6,
       "changedWeeks": 9,
-      "avgJaccard": 0.119,
+      "avgJaccard": 0.107,
       "firstVsLastOverlap": 3,
       "firstVsLastJaccard": 0.333
     },
@@ -579,32 +579,32 @@
       "name": "몬테카를로",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 3.56,
+      "avgChangePerWeek": 3.78,
       "maxChange": 5,
       "changedWeeks": 9,
-      "avgJaccard": 0.275,
-      "firstVsLastOverlap": 2,
-      "firstVsLastJaccard": 0.2
+      "avgJaccard": 0.248,
+      "firstVsLastOverlap": 1,
+      "firstVsLastJaccard": 0.091
     },
     "delta": {
       "name": "델타 수열",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 4.44,
+      "avgChangePerWeek": 4.22,
       "maxChange": 6,
       "changedWeeks": 7,
-      "avgJaccard": 0.244,
-      "firstVsLastOverlap": 2,
-      "firstVsLastJaccard": 0.2
+      "avgJaccard": 0.267,
+      "firstVsLastOverlap": 0,
+      "firstVsLastJaccard": 0
     },
     "genetic": {
       "name": "유전 알고리즘",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 1.44,
+      "avgChangePerWeek": 1.56,
       "maxChange": 2,
       "changedWeeks": 9,
-      "avgJaccard": 0.619,
+      "avgJaccard": 0.595,
       "firstVsLastOverlap": 4,
       "firstVsLastJaccard": 0.5
     },
@@ -612,12 +612,12 @@
       "name": "핫/콜드",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 3.22,
+      "avgChangePerWeek": 3.11,
       "maxChange": 4,
       "changedWeeks": 9,
-      "avgJaccard": 0.307,
-      "firstVsLastOverlap": 4,
-      "firstVsLastJaccard": 0.5
+      "avgJaccard": 0.322,
+      "firstVsLastOverlap": 3,
+      "firstVsLastJaccard": 0.333
     }
   }
 }
