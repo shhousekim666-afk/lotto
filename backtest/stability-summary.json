@@ -1,70 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-11-22T04:28:10.657Z",
+    "generatedAt": "2026-12-03T12:44:37.511Z",
     "weekRange": [
-      1242,
-      1251
+      1243,
+      1252
     ],
     "weeksTracked": 10,
     "monteSims": 100000,
     "seedConvention": "round=current_max, runIdx=0",
-    "elapsedSec": 2.74
+    "elapsedSec": 3.09
   },
   "weeks": [
-    {
-      "round": 1242,
-      "date": "2026-09-19",
-      "predictions": {
-        "freq": [
-          3,
-          12,
-          18,
-          20,
-          33,
-          34
-        ],
-        "cooccur": [
-          1,
-          3,
-          12,
-          15,
-          24,
-          27
-        ],
-        "monte": [
-          7,
-          12,
-          33,
-          37,
-          38,
-          40
-        ],
-        "delta": [
-          2,
-          8,
-          15,
-          21,
-          28,
-          35
-        ],
-        "genetic": [
-          12,
-          13,
-          18,
-          27,
-          33,
-          34
-        ],
-        "hotcold": [
-          18,
-          27,
-          28,
-          31,
-          33,
-          38
-        ]
-      }
-    },
     {
       "round": 1243,
       "date": "2026-09-26",
@@ -550,6 +496,60 @@
           44
         ]
       }
+    },
+    {
+      "round": 1252,
+      "date": "2026-11-28",
+      "predictions": {
+        "freq": [
+          14,
+          18,
+          34,
+          37,
+          38,
+          45
+        ],
+        "cooccur": [
+          7,
+          12,
+          13,
+          29,
+          33,
+          40
+        ],
+        "monte": [
+          13,
+          29,
+          33,
+          37,
+          38,
+          40
+        ],
+        "delta": [
+          3,
+          9,
+          16,
+          22,
+          29,
+          36
+        ],
+        "genetic": [
+          12,
+          13,
+          18,
+          27,
+          34,
+          42
+        ],
+        "hotcold": [
+          16,
+          18,
+          31,
+          38,
+          42,
+          44
+        ]
+      }
     }
   ],
   "stats": {
@@ -557,21 +557,21 @@
       "name": "빈도 분석",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 3.11,
-      "maxChange": 5,
+      "avgChangePerWeek": 2.89,
+      "maxChange": 4,
       "changedWeeks": 9,
-      "avgJaccard": 0.332,
-      "firstVsLastOverlap": 2,
-      "firstVsLastJaccard": 0.2
+      "avgJaccard": 0.359,
+      "firstVsLastOverlap": 3,
+      "firstVsLastJaccard": 0.333
     },
     "cooccur": {
       "name": "공출현 행렬",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 5.11,
+      "avgChangePerWeek": 4.89,
       "maxChange": 6,
       "changedWeeks": 9,
-      "avgJaccard": 0.085,
+      "avgJaccard": 0.107,
       "firstVsLastOverlap": 2,
       "firstVsLastJaccard": 0.2
     },
@@ -579,12 +579,12 @@
       "name": "몬테카를로",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 3.89,
-      "maxChange": 5,
+      "avgChangePerWeek": 4,
+      "maxChange": 6,
       "changedWeeks": 9,
-      "avgJaccard": 0.236,
-      "firstVsLastOverlap": 1,
-      "firstVsLastJaccard": 0.091
+      "avgJaccard": 0.226,
+      "firstVsLastOverlap": 0,
+      "firstVsLastJaccard": 0
     },
     "delta": {
       "name": "델타 수열",
@@ -601,23 +601,23 @@
       "name": "유전 알고리즘",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 1.56,
+      "avgChangePerWeek": 1.67,
       "maxChange": 2,
       "changedWeeks": 9,
-      "avgJaccard": 0.595,
-      "firstVsLastOverlap": 5,
-      "firstVsLastJaccard": 0.714
+      "avgJaccard": 0.571,
+      "firstVsLastOverlap": 4,
+      "firstVsLastJaccard": 0.5
     },
     "hotcold": {
       "name": "핫/콜드",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 3,
+      "avgChangePerWeek": 2.89,
       "maxChange": 4,
       "changedWeeks": 9,
-      "avgJaccard": 0.337,
-      "firstVsLastOverlap": 2,
-      "firstVsLastJaccard": 0.2
+      "avgJaccard": 0.356,
+      "firstVsLastOverlap": 3,
+      "firstVsLastJaccard": 0.333
     }
   }
 }

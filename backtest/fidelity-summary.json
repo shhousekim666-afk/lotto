@@ -1,41 +1,41 @@
 {
   "meta": {
-    "generatedAt": "2026-11-22T04:28:00.365Z"
+    "generatedAt": "2026-12-03T12:44:27.467Z"
   },
   "algos": {
     "freq": {
       "name": "빈도 분석",
-      "evalCount": 95100,
+      "evalCount": 95200,
       "mean": 1.2112,
       "std": 0.1766,
-      "median": 1.2054,
-      "p5": 0.9363,
-      "p95": 1.5242,
+      "median": 1.2053,
+      "p5": 0.9362,
+      "p95": 1.5241,
       "baseline": 0
     },
     "cooccur": {
       "name": "공출현 행렬",
-      "evalCount": 95100,
-      "mean": 1.3445,
+      "evalCount": 95200,
+      "mean": 1.3444,
       "std": 0.1038,
-      "median": 1.3178,
-      "p5": 1.213,
+      "median": 1.3176,
+      "p5": 1.2129,
       "p95": 1.5365,
       "baseline": 1
     },
     "monte": {
       "name": "몬테카를로",
-      "evalCount": 95100,
-      "mean": 1.3779,
+      "evalCount": 95200,
+      "mean": 1.3778,
       "std": 0.104,
-      "median": 1.3579,
+      "median": 1.3576,
       "p5": 1.2531,
-      "p95": 1.5625,
+      "p95": 1.5624,
       "baseline": 1
     },
     "delta": {
       "name": "델타 수열",
-      "evalCount": 95100,
+      "evalCount": 95200,
       "mean": 0.7564,
       "std": 0.0129,
       "median": 0.7541,
@@ -45,7 +45,7 @@
     },
     "genetic": {
       "name": "유전 알고리즘",
-      "evalCount": 95100,
+      "evalCount": 95200,
       "mean": 0.9927,
       "std": 0.0221,
       "median": 1,
@@ -55,9 +55,9 @@
     },
     "hotcold": {
       "name": "핫/콜드",
-      "evalCount": 95100,
+      "evalCount": 95200,
       "mean": 1.363,
-      "std": 0.0822,
+      "std": 0.0821,
       "median": 1.3581,
       "p5": 1.235,
       "p95": 1.5082,
