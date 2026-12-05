@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T12:49:03.719Z",
+    "generatedAt": "2026-12-05T15:53:14.312Z",
     "trainRange": [
       301,
       1100
     ],
     "holdoutRange": [
       1101,
-      1252
+      1253
     ],
     "overfitThresholdPct": 10,
-    "elapsedSec": 266.16,
+    "elapsedSec": 266.55,
     "selectionVersion": 2,
     "selectionMetric": "trainMean",
     "prospectiveStart": 1242,
@@ -27,9 +27,9 @@
           "paramKey": "topK=12",
           "trainMean": 0.7963,
           "trainStd": 0.7967,
-          "holdoutMean": 0.75,
-          "holdoutStd": 0.7968,
-          "deltaPct": 5.81,
+          "holdoutMean": 0.7516,
+          "holdoutStd": 0.7944,
+          "deltaPct": 5.61,
           "overfit": false
         },
         {
@@ -39,9 +39,9 @@
           "paramKey": "topK=20",
           "trainMean": 0.79,
           "trainStd": 0.7927,
-          "holdoutMean": 0.7566,
-          "holdoutStd": 0.7345,
-          "deltaPct": 4.23,
+          "holdoutMean": 0.7582,
+          "holdoutStd": 0.7323,
+          "deltaPct": 4.03,
           "overfit": false
         },
         {
@@ -51,9 +51,9 @@
           "paramKey": "topK=15",
           "trainMean": 0.7863,
           "trainStd": 0.7988,
-          "holdoutMean": 0.8553,
-          "holdoutStd": 0.8615,
-          "deltaPct": -8.78,
+          "holdoutMean": 0.8562,
+          "holdoutStd": 0.8588,
+          "deltaPct": -8.89,
           "overfit": false
         },
         {
@@ -63,9 +63,9 @@
           "paramKey": "topK=6",
           "trainMean": 0.775,
           "trainStd": 0.7933,
-          "holdoutMean": 0.8026,
-          "holdoutStd": 0.8275,
-          "deltaPct": -3.56,
+          "holdoutMean": 0.8039,
+          "holdoutStd": 0.8249,
+          "deltaPct": -3.73,
           "overfit": false
         },
         {
@@ -75,9 +75,9 @@
           "paramKey": "topK=10",
           "trainMean": 0.7688,
           "trainStd": 0.7923,
-          "holdoutMean": 0.8026,
-          "holdoutStd": 0.7783,
-          "deltaPct": -4.4,
+          "holdoutMean": 0.7974,
+          "holdoutStd": 0.7785,
+          "deltaPct": -3.72,
           "overfit": false
         }
       ],
@@ -88,9 +88,9 @@
         "paramKey": "topK=12",
         "trainMean": 0.7963,
         "trainStd": 0.7967,
-        "holdoutMean": 0.75,
-        "holdoutStd": 0.7968,
-        "deltaPct": 5.81,
+        "holdoutMean": 0.7516,
+        "holdoutStd": 0.7944,
+        "deltaPct": 5.61,
         "overfit": false
       },
       "defaults": {
@@ -107,9 +107,9 @@
           "paramKey": "sims=1000",
           "trainMean": 0.79,
           "trainStd": 0.7719,
-          "holdoutMean": 0.8487,
-          "holdoutStd": 0.8867,
-          "deltaPct": -7.43,
+          "holdoutMean": 0.8562,
+          "holdoutStd": 0.8887,
+          "deltaPct": -8.38,
           "overfit": false
         },
         {
@@ -119,9 +119,9 @@
           "paramKey": "sims=10000",
           "trainMean": 0.79,
           "trainStd": 0.7911,
-          "holdoutMean": 0.7303,
-          "holdoutStd": 0.7431,
-          "deltaPct": 7.56,
+          "holdoutMean": 0.732,
+          "holdoutStd": 0.741,
+          "deltaPct": 7.34,
           "overfit": false
         },
         {
@@ -131,9 +131,9 @@
           "paramKey": "sims=5000",
           "trainMean": 0.78,
           "trainStd": 0.7772,
-          "holdoutMean": 0.7895,
-          "holdoutStd": 0.8162,
-          "deltaPct": -1.22,
+          "holdoutMean": 0.7908,
+          "holdoutStd": 0.8137,
+          "deltaPct": -1.38,
           "overfit": false
         },
         {
@@ -143,9 +143,9 @@
           "paramKey": "sims=30000",
           "trainMean": 0.7725,
           "trainStd": 0.7604,
-          "holdoutMean": 0.7829,
-          "holdoutStd": 0.7602,
-          "deltaPct": -1.35,
+          "holdoutMean": 0.7843,
+          "holdoutStd": 0.7579,
+          "deltaPct": -1.53,
           "overfit": false
         }
       ],
@@ -156,9 +156,9 @@
         "paramKey": "sims=1000",
         "trainMean": 0.79,
         "trainStd": 0.7719,
-        "holdoutMean": 0.8487,
-        "holdoutStd": 0.8867,
-        "deltaPct": -7.43,
+        "holdoutMean": 0.8562,
+        "holdoutStd": 0.8887,
+        "deltaPct": -8.38,
         "overfit": false
       },
       "defaults": {
@@ -175,9 +175,9 @@
           "paramKey": "window=50",
           "trainMean": 0.8488,
           "trainStd": 0.8037,
-          "holdoutMean": 0.8026,
-          "holdoutStd": 0.7525,
-          "deltaPct": 5.44,
+          "holdoutMean": 0.8039,
+          "holdoutStd": 0.7502,
+          "deltaPct": 5.29,
           "overfit": false
         },
         {
@@ -187,9 +187,9 @@
           "paramKey": "window=30",
           "trainMean": 0.835,
           "trainStd": 0.7955,
-          "holdoutMean": 0.7171,
-          "holdoutStd": 0.673,
-          "deltaPct": 14.12,
+          "holdoutMean": 0.7124,
+          "holdoutStd": 0.6732,
+          "deltaPct": 14.68,
           "overfit": true
         },
         {
@@ -199,9 +199,9 @@
           "paramKey": "window=10",
           "trainMean": 0.815,
           "trainStd": 0.7702,
-          "holdoutMean": 0.7829,
-          "holdoutStd": 0.794,
-          "deltaPct": 3.94,
+          "holdoutMean": 0.7843,
+          "holdoutStd": 0.7916,
+          "deltaPct": 3.77,
           "overfit": false
         },
         {
@@ -211,9 +211,9 @@
           "paramKey": "window=20",
           "trainMean": 0.805,
           "trainStd": 0.8028,
-          "holdoutMean": 0.7566,
-          "holdoutStd": 0.6977,
-          "deltaPct": 6.01,
+          "holdoutMean": 0.7516,
+          "holdoutStd": 0.6981,
+          "deltaPct": 6.63,
           "overfit": false
         },
         {
@@ -223,9 +223,9 @@
           "paramKey": "window=100",
           "trainMean": 0.7738,
           "trainStd": 0.7859,
-          "holdoutMean": 0.8026,
-          "holdoutStd": 0.7783,
-          "deltaPct": -3.72,
+          "holdoutMean": 0.7974,
+          "holdoutStd": 0.7785,
+          "deltaPct": -3.05,
           "overfit": false
         }
       ],
@@ -236,9 +236,9 @@
         "paramKey": "window=50",
         "trainMean": 0.8488,
         "trainStd": 0.8037,
-        "holdoutMean": 0.8026,
-        "holdoutStd": 0.7525,
-        "deltaPct": 5.44,
+        "holdoutMean": 0.8039,
+        "holdoutStd": 0.7502,
+        "deltaPct": 5.29,
         "overfit": false
       },
       "defaults": {
@@ -256,9 +256,9 @@
           "paramKey": "gens=100/popSize=100",
           "trainMean": 0.8037,
           "trainStd": 0.7876,
-          "holdoutMean": 0.7303,
-          "holdoutStd": 0.7342,
-          "deltaPct": 9.13,
+          "holdoutMean": 0.732,
+          "holdoutStd": 0.7321,
+          "deltaPct": 8.92,
           "overfit": false
         },
         {
@@ -269,9 +269,9 @@
           "paramKey": "gens=200/popSize=100",
           "trainMean": 0.7963,
           "trainStd": 0.7598,
-          "holdoutMean": 0.8882,
-          "holdoutStd": 0.7656,
-          "deltaPct": -11.54,
+          "holdoutMean": 0.8889,
+          "holdoutStd": 0.7632,
+          "deltaPct": -11.63,
           "overfit": true
         },
         {
@@ -282,9 +282,9 @@
           "paramKey": "gens=100/popSize=200",
           "trainMean": 0.78,
           "trainStd": 0.79,
-          "holdoutMean": 0.9013,
-          "holdoutStd": 0.8172,
-          "deltaPct": -15.55,
+          "holdoutMean": 0.902,
+          "holdoutStd": 0.8146,
+          "deltaPct": -15.64,
           "overfit": true
         },
         {
@@ -295,9 +295,9 @@
           "paramKey": "gens=50/popSize=50",
           "trainMean": 0.78,
           "trainStd": 0.7772,
-          "holdoutMean": 0.7697,
-          "holdoutStd": 0.7563,
-          "deltaPct": 1.32,
+          "holdoutMean": 0.7712,
+          "holdoutStd": 0.754,
+          "deltaPct": 1.13,
           "overfit": false
         },
         {
@@ -308,9 +308,9 @@
           "paramKey": "gens=200/popSize=50",
           "trainMean": 0.7712,
           "trainStd": 0.7915,
-          "holdoutMean": 0.7763,
-          "holdoutStd": 0.8046,
-          "deltaPct": -0.66,
+          "holdoutMean": 0.7778,
+          "holdoutStd": 0.8021,
+          "deltaPct": -0.86,
           "overfit": false
         },
         {
@@ -321,9 +321,9 @@
           "paramKey": "gens=50/popSize=100",
           "trainMean": 0.77,
           "trainStd": 0.7711,
-          "holdoutMean": 0.8158,
-          "holdoutStd": 0.8064,
-          "deltaPct": -5.95,
+          "holdoutMean": 0.817,
+          "holdoutStd": 0.8039,
+          "deltaPct": -6.1,
           "overfit": false
         },
         {
@@ -334,9 +334,9 @@
           "paramKey": "gens=50/popSize=200",
           "trainMean": 0.7675,
           "trainStd": 0.749,
-          "holdoutMean": 0.7763,
-          "holdoutStd": 0.7712,
-          "deltaPct": -1.15,
+          "holdoutMean": 0.7778,
+          "holdoutStd": 0.7689,
+          "deltaPct": -1.34,
           "overfit": false
         },
         {
@@ -347,9 +347,9 @@
           "paramKey": "gens=200/popSize=200",
           "trainMean": 0.7538,
           "trainStd": 0.7701,
-          "holdoutMean": 0.8487,
-          "holdoutStd": 0.7501,
-          "deltaPct": -12.59,
+          "holdoutMean": 0.8497,
+          "holdoutStd": 0.7477,
+          "deltaPct": -12.72,
           "overfit": true
         },
         {
@@ -360,9 +360,9 @@
           "paramKey": "gens=100/popSize=50",
           "trainMean": 0.7438,
           "trainStd": 0.7487,
-          "holdoutMean": 0.7961,
-          "holdoutStd": 0.8139,
-          "deltaPct": -7.03,
+          "holdoutMean": 0.7974,
+          "holdoutStd": 0.8114,
+          "deltaPct": -7.21,
           "overfit": false
         }
       ],
@@ -374,9 +374,9 @@
         "paramKey": "gens=100/popSize=100",
         "trainMean": 0.8037,
         "trainStd": 0.7876,
-        "holdoutMean": 0.7303,
-        "holdoutStd": 0.7342,
-        "deltaPct": 9.13,
+        "holdoutMean": 0.732,
+        "holdoutStd": 0.7321,
+        "deltaPct": 8.92,
         "overfit": false
       },
       "defaults": {

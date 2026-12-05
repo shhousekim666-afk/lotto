@@ -1,70 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T12:44:37.511Z",
+    "generatedAt": "2026-12-05T15:48:47.717Z",
     "weekRange": [
-      1243,
-      1252
+      1244,
+      1253
     ],
     "weeksTracked": 10,
     "monteSims": 100000,
     "seedConvention": "round=current_max, runIdx=0",
-    "elapsedSec": 3.09
+    "elapsedSec": 3.08
   },
   "weeks": [
-    {
-      "round": 1243,
-      "date": "2026-09-26",
-      "predictions": {
-        "freq": [
-          14,
-          27,
-          33,
-          38,
-          40,
-          45
-        ],
-        "cooccur": [
-          7,
-          13,
-          18,
-          37,
-          38,
-          45
-        ],
-        "monte": [
-          1,
-          12,
-          15,
-          28,
-          34,
-          42
-        ],
-        "delta": [
-          1,
-          7,
-          14,
-          20,
-          27,
-          34
-        ],
-        "genetic": [
-          4,
-          12,
-          13,
-          27,
-          33,
-          34
-        ],
-        "hotcold": [
-          13,
-          15,
-          16,
-          31,
-          33,
-          38
-        ]
-      }
-    },
     {
       "round": 1244,
       "date": "2026-10-03",
@@ -550,6 +496,60 @@
           44
         ]
       }
+    },
+    {
+      "round": 1253,
+      "date": "2026-12-05",
+      "predictions": {
+        "freq": [
+          12,
+          13,
+          18,
+          27,
+          34,
+          38
+        ],
+        "cooccur": [
+          13,
+          18,
+          31,
+          34,
+          38,
+          45
+        ],
+        "monte": [
+          1,
+          3,
+          12,
+          13,
+          24,
+          27
+        ],
+        "delta": [
+          2,
+          8,
+          15,
+          21,
+          28,
+          35
+        ],
+        "genetic": [
+          13,
+          18,
+          24,
+          27,
+          33,
+          34
+        ],
+        "hotcold": [
+          13,
+          18,
+          19,
+          28,
+          31,
+          42
+        ]
+      }
     }
   ],
   "stats": {
@@ -557,21 +557,21 @@
       "name": "빈도 분석",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 2.89,
+      "avgChangePerWeek": 3,
       "maxChange": 4,
       "changedWeeks": 9,
-      "avgJaccard": 0.359,
-      "firstVsLastOverlap": 3,
-      "firstVsLastJaccard": 0.333
+      "avgJaccard": 0.341,
+      "firstVsLastOverlap": 4,
+      "firstVsLastJaccard": 0.5
     },
     "cooccur": {
       "name": "공출현 행렬",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 4.89,
+      "avgChangePerWeek": 5,
       "maxChange": 6,
       "changedWeeks": 9,
-      "avgJaccard": 0.107,
+      "avgJaccard": 0.095,
       "firstVsLastOverlap": 2,
       "firstVsLastJaccard": 0.2
     },
@@ -579,12 +579,12 @@
       "name": "몬테카를로",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 4,
+      "avgChangePerWeek": 4.33,
       "maxChange": 6,
       "changedWeeks": 9,
-      "avgJaccard": 0.226,
-      "firstVsLastOverlap": 0,
-      "firstVsLastJaccard": 0
+      "avgJaccard": 0.18,
+      "firstVsLastOverlap": 1,
+      "firstVsLastJaccard": 0.091
     },
     "delta": {
       "name": "델타 수열",
