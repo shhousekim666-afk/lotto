@@ -1,70 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T15:48:47.717Z",
+    "generatedAt": "2026-12-12T13:51:30.058Z",
     "weekRange": [
-      1244,
-      1253
+      1245,
+      1254
     ],
     "weeksTracked": 10,
     "monteSims": 100000,
     "seedConvention": "round=current_max, runIdx=0",
-    "elapsedSec": 3.08
+    "elapsedSec": 3.09
   },
   "weeks": [
-    {
-      "round": 1244,
-      "date": "2026-10-03",
-      "predictions": {
-        "freq": [
-          18,
-          27,
-          34,
-          38,
-          40,
-          45
-        ],
-        "cooccur": [
-          3,
-          8,
-          27,
-          38,
-          39,
-          45
-        ],
-        "monte": [
-          12,
-          15,
-          18,
-          34,
-          42,
-          45
-        ],
-        "delta": [
-          4,
-          10,
-          17,
-          23,
-          30,
-          37
-        ],
-        "genetic": [
-          7,
-          12,
-          13,
-          18,
-          33,
-          34
-        ],
-        "hotcold": [
-          13,
-          15,
-          27,
-          28,
-          31,
-          34
-        ]
-      }
-    },
     {
       "round": 1245,
       "date": "2026-10-10",
@@ -550,6 +496,60 @@
           42
         ]
       }
+    },
+    {
+      "round": 1254,
+      "date": "2026-12-12",
+      "predictions": {
+        "freq": [
+          12,
+          13,
+          14,
+          16,
+          18,
+          27
+        ],
+        "cooccur": [
+          4,
+          13,
+          18,
+          33,
+          37,
+          45
+        ],
+        "monte": [
+          10,
+          13,
+          31,
+          33,
+          37,
+          40
+        ],
+        "delta": [
+          2,
+          8,
+          15,
+          21,
+          28,
+          35
+        ],
+        "genetic": [
+          13,
+          18,
+          27,
+          33,
+          34,
+          38
+        ],
+        "hotcold": [
+          15,
+          16,
+          18,
+          27,
+          38,
+          42
+        ]
+      }
     }
   ],
   "stats": {
@@ -557,23 +557,23 @@
       "name": "빈도 분석",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 3,
+      "avgChangePerWeek": 2.89,
       "maxChange": 4,
       "changedWeeks": 9,
-      "avgJaccard": 0.341,
-      "firstVsLastOverlap": 4,
-      "firstVsLastJaccard": 0.5
+      "avgJaccard": 0.359,
+      "firstVsLastOverlap": 2,
+      "firstVsLastJaccard": 0.2
     },
     "cooccur": {
       "name": "공출현 행렬",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 5,
+      "avgChangePerWeek": 4.67,
       "maxChange": 6,
       "changedWeeks": 9,
-      "avgJaccard": 0.095,
-      "firstVsLastOverlap": 2,
-      "firstVsLastJaccard": 0.2
+      "avgJaccard": 0.132,
+      "firstVsLastOverlap": 1,
+      "firstVsLastJaccard": 0.091
     },
     "monte": {
       "name": "몬테카를로",
@@ -590,10 +590,10 @@
       "name": "델타 수열",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 3.56,
+      "avgChangePerWeek": 2.89,
       "maxChange": 6,
-      "changedWeeks": 6,
-      "avgJaccard": 0.378,
+      "changedWeeks": 5,
+      "avgJaccard": 0.489,
       "firstVsLastOverlap": 0,
       "firstVsLastJaccard": 0
     },
@@ -601,10 +601,10 @@
       "name": "유전 알고리즘",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 1.67,
+      "avgChangePerWeek": 1.56,
       "maxChange": 2,
       "changedWeeks": 9,
-      "avgJaccard": 0.571,
+      "avgJaccard": 0.595,
       "firstVsLastOverlap": 4,
       "firstVsLastJaccard": 0.5
     },
@@ -612,10 +612,10 @@
       "name": "핫/콜드",
       "det": false,
       "transitions": 9,
-      "avgChangePerWeek": 2.89,
+      "avgChangePerWeek": 3,
       "maxChange": 4,
       "changedWeeks": 9,
-      "avgJaccard": 0.356,
+      "avgJaccard": 0.341,
       "firstVsLastOverlap": 3,
       "firstVsLastJaccard": 0.333
     }
