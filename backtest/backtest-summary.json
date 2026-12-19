@@ -3,14 +3,14 @@
     "evaluationVersion": 2,
     "significanceMethod": "paired-centered-bootstrap-one-sided",
     "hitStdDefinition": "individual-ticket",
-    "generatedAt": "2026-12-12T13:51:18.572Z",
-    "totalDraws": 1254,
+    "generatedAt": "2026-12-19T13:44:19.553Z",
+    "totalDraws": 1255,
     "evalStart": 301,
-    "evalEnd": 1254,
+    "evalEnd": 1255,
     "step": 1,
     "randRuns": 100,
     "monteSims": 10000,
-    "elapsedSec": 3729.79,
+    "elapsedSec": 4313.27,
     "detailFile": "backtest-detail.json"
   },
   "algos": {
@@ -18,11 +18,11 @@
       "algoId": "freq",
       "name": "빈도 분석",
       "det": false,
-      "evalRounds": 954,
-      "hitMean": 0.7791,
-      "hitStd": 0.7843,
+      "evalRounds": 955,
+      "hitMean": 0.7798,
+      "hitStd": 0.7846,
       "hitDist": [
-        396,
+        397,
         392,
         139,
         26,
@@ -30,12 +30,12 @@
         0,
         0
       ],
-      "meanBS": 0.166271,
+      "meanBS": 0.166238,
       "meanBSRef": 0.115556,
-      "bss": -0.438884,
+      "bss": -0.438597,
       "bssCI": [
-        -0.451861,
-        -0.426226
+        -0.451471,
+        -0.425912
       ],
       "pValue": 1,
       "nullSimCount": 0,
@@ -49,11 +49,11 @@
       "algoId": "cooccur",
       "name": "공출현 행렬",
       "det": false,
-      "evalRounds": 954,
-      "hitMean": 0.7842,
+      "evalRounds": 955,
+      "hitMean": 0.7839,
       "hitStd": 0.7842,
       "hitDist": [
-        364,
+        365,
         417,
         150,
         20,
@@ -61,12 +61,12 @@
         0,
         0
       ],
-      "meanBS": 0.134348,
+      "meanBS": 0.134357,
       "meanBSRef": 0.115556,
-      "bss": -0.162623,
+      "bss": -0.162704,
       "bssCI": [
-        -0.170771,
-        -0.154367
+        -0.170957,
+        -0.154425
       ],
       "pValue": 1,
       "nullSimCount": 0,
@@ -80,11 +80,11 @@
       "algoId": "monte",
       "name": "몬테카를로",
       "det": false,
-      "evalRounds": 954,
-      "hitMean": 0.7746,
-      "hitStd": 0.7748,
+      "evalRounds": 955,
+      "hitMean": 0.7744,
+      "hitStd": 0.7747,
       "hitDist": [
-        399,
+        400,
         385,
         149,
         21,
@@ -94,10 +94,10 @@
       ],
       "meanBS": 0.146925,
       "meanBSRef": 0.115556,
-      "bss": -0.271463,
+      "bss": -0.271471,
       "bssCI": [
-        -0.282499,
-        -0.260358
+        -0.282528,
+        -0.260395
       ],
       "pValue": 1,
       "nullSimCount": 0,
@@ -111,24 +111,24 @@
       "algoId": "delta",
       "name": "델타 수열",
       "det": false,
-      "evalRounds": 954,
+      "evalRounds": 955,
       "hitMean": 0.8043,
-      "hitStd": 0.7813,
+      "hitStd": 0.7812,
       "hitDist": [
         365,
-        412,
+        413,
         150,
         26,
         1,
         0,
         0
       ],
-      "meanBS": 0.125198,
+      "meanBS": 0.125197,
       "meanBSRef": 0.115556,
-      "bss": -0.083444,
+      "bss": -0.083432,
       "bssCI": [
-        -0.0892,
-        -0.077814
+        -0.089008,
+        -0.077629
       ],
       "pValue": 1,
       "nullSimCount": 0,
@@ -142,11 +142,11 @@
       "algoId": "genetic",
       "name": "유전 알고리즘",
       "det": false,
-      "evalRounds": 954,
-      "hitMean": 0.7849,
+      "evalRounds": 955,
+      "hitMean": 0.7843,
       "hitStd": 0.7722,
       "hitDist": [
-        410,
+        411,
         391,
         132,
         20,
@@ -154,12 +154,12 @@
         0,
         0
       ],
-      "meanBS": 0.185837,
+      "meanBS": 0.185874,
       "meanBSRef": 0.115556,
-      "bss": -0.608204,
+      "bss": -0.608523,
       "bssCI": [
-        -0.623233,
-        -0.592884
+        -0.623755,
+        -0.592981
       ],
       "pValue": 1,
       "nullSimCount": 0,
@@ -173,24 +173,24 @@
       "algoId": "hotcold",
       "name": "핫/콜드",
       "det": false,
-      "evalRounds": 954,
-      "hitMean": 0.8032,
-      "hitStd": 0.7852,
+      "evalRounds": 955,
+      "hitMean": 0.8035,
+      "hitStd": 0.7851,
       "hitDist": [
         368,
-        392,
+        393,
         172,
         22,
         0,
         0,
         0
       ],
-      "meanBS": 0.167334,
+      "meanBS": 0.167325,
       "meanBSRef": 0.115556,
-      "bss": -0.448085,
+      "bss": -0.448001,
       "bssCI": [
-        -0.461158,
-        -0.435379
+        -0.46087,
+        -0.435252
       ],
       "pValue": 1,
       "nullSimCount": 0,

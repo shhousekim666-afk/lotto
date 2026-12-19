@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T13:56:06.372Z",
-    "totalDraws": 1254,
+    "generatedAt": "2026-12-19T13:49:49.340Z",
+    "totalDraws": 1255,
     "evalStart": 301,
-    "evalEnd": 1254,
-    "evalRounds": 954,
+    "evalEnd": 1255,
+    "evalRounds": 955,
     "priorStrength": 45
   },
   "model": {
     "name": "베이지안 빈도 모델",
-    "hitMean": 0.7788,
+    "hitMean": 0.778,
     "randomExpectedHit": 0.8,
     "hitDistribution": [
-      401,
+      402,
       393,
       132,
       26,
@@ -22,10 +22,10 @@
     ],
     "joint": {
       "name": "빈도+공출현 공동분포 모델",
-      "hitMean": 0.7778,
+      "hitMean": 0.777,
       "randomExpectedHit": 0.8,
       "hitDistribution": [
-        394,
+        395,
         399,
         141,
         19,
@@ -34,8 +34,8 @@
         0
       ]
     },
-    "meanLogLoss": 0.393323,
+    "meanLogLoss": 0.393321,
     "baselineLogLoss": 0.392674,
-    "logLossSkill": -0.001652
+    "logLossSkill": -0.001648
   }
 }
